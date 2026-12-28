@@ -39,7 +39,7 @@
       <h3><a href="https://github.com/utkarsh9508/human-activity-recognition">Human Activity Recognition</a></h3>
       <p>A webcam pipeline that trains graph neural networks on body movement, with a coach that counts reps.</p>
       <p><b>33 body joints · 8 activities · 3 models to compare</b></p>
-      <p><code>PyTorch</code> <code>MediaPipe</code> <code>OpenCV</code> · Team of 2</p>
+      <p><code>PyTorch</code> <code>MediaPipe</code> <code>OpenCV</code> · Solo</p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/utkarsh9508/thermal-person-detection"><img src="https://raw.githubusercontent.com/utkarsh9508/utkarsh-portfolio/main/src/assets/project-thermal.webp" alt="Simulated heat image with two warm shapes outlined"></a>
@@ -47,6 +47,17 @@
       <p>Finds people and estimates their distance from a heat sensor, so it works without light.</p>
       <p><b>32×24 sensor · results over UART every 2 seconds</b></p>
       <p><code>Python</code> <code>OpenCV</code> <code>Raspberry Pi</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/utkarsh9508/SpectraMPMC"><img src="https://raw.githubusercontent.com/utkarsh9508/SpectraMPMC/main/server/public/spectra.jpg" width="230" alt="Spectra smartwatch logo"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/utkarsh9508/SpectraMPMC">Spectra Smartwatch</a></h3>
+      <p>An ESP8266 smartwatch that sends its readings to a web dashboard, where an AI assistant answers questions about them.</p>
+      <p><b>New readings every second · typed or spoken questions</b></p>
+      <p><code>Arduino C++</code> <code>Node.js</code> <code>Gemini API</code> · Team of 2</p>
     </td>
   </tr>
 </table>
