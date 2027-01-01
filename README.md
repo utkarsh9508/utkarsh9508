@@ -3,6 +3,14 @@
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
+    <source media="(prefers-color-scheme: light)" srcset="light_mode.svg">
+    <img src="dark_mode.svg" width="100%" alt="ASCII portrait of Utkarsh Raj with GitHub stats">
+  </picture>
+</p>
+
+<p align="center">
   Third-year B.Tech CSE student at VIT Vellore (class of 2028), <b>looking for a software internship</b>.<br>
   I build web apps, database systems and computer vision projects.
 </p>
