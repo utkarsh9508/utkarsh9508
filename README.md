@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://utkarshraj.app"><img src="header.svg" width="100%" alt="Utkarsh Raj, CSE student, VIT Vellore 2028"></a>
+  <img src="dark_mode.svg" width="100%" alt="ASCII portrait of Utkarsh Raj with GitHub stats">
 </p>
 
 <p align="center">
-  <img src="dark_mode.svg" width="100%" alt="ASCII portrait of Utkarsh Raj with GitHub stats">
+  <a href="https://utkarshraj.app"><img src="header.svg" width="100%" alt="Utkarsh Raj, CSE student, VIT Vellore 2028"></a>
 </p>
 
 <p align="center">
@@ -79,9 +79,31 @@
 
 ## Tech stack
 
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,js,cpp,java,c" alt="Python, JavaScript, C++, Java, C"></td>
+  </tr>
+  <tr>
+    <td><b>Web</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,html,css,tailwind,nodejs,flask" alt="React, HTML, CSS, Tailwind CSS, Node.js, Flask"></td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,sqlite" alt="MySQL, SQLite"></td>
+  </tr>
+  <tr>
+    <td><b>Machine learning and vision</b></td>
+    <td><img src="https://skillicons.dev/icons?i=pytorch,opencv" alt="PyTorch, OpenCV"></td>
+  </tr>
+  <tr>
+    <td><b>Hardware and tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=raspberrypi,arduino,git,github,vscode" alt="Raspberry Pi, Arduino, Git, GitHub, VS Code"></td>
+  </tr>
+</table>
+
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,c,js,html,css,react,tailwind,flask&perline=10" alt="Python, C++, Java, C, JavaScript, HTML, CSS, React, Tailwind CSS, Flask"><br>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,pytorch,opencv,raspberrypi,git,github,vscode&perline=10" alt="MySQL, SQLite, PyTorch, OpenCV, Raspberry Pi, Git, GitHub, VS Code">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=utkarsh9508&layout=compact&langs_count=6&hide_border=true&bg_color=0f1713&title_color=7fcfa3&text_color=e8ece8" alt="Languages used most in my repositories">
 </p>
 
 **Fundamentals:** data structures and algorithms, DBMS, operating systems, computer networks, OOP
